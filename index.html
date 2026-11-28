@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Pearl (होटल पर्ल) | 3-Star Hotel Near Delhi Airport & Aerocity, New Delhi</title>
+  <meta name="description" content="Hotel Pearl (होटल पर्ल) is a 3-star hotel in Mahipalpur, New Delhi near Delhi Airport and Aerocity metro station. Rated 4.6 across 4,370 Google reviews. Call 088824 17485." />
+  <meta name="keywords" content="Hotel Pearl, होटल पर्ल, Mahipalpur hotel, hotel near Delhi Airport, Aerocity hotel, 3-star hotel New Delhi, 088824 17485" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display, Plus Jakarta Sans, and Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#171412',
+            espressoLight: '#241F1C',
+            pearl: '#FAF7F2',
+            pearlDark: '#EFE9DE',
+            champagne: '#C5A059',
+            champagneLight: '#D8B979',
+            ink: '#1C1917',
+            muted: '#57534E'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', '"Playfair Display"', 'Georgia', 'serif'],
+            display: ['"Playfair Display"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            hindi: ['"Noto Sans Devanagari"', 'sans-serif']
+          },
+          boxShadow: {
+            editorial: '0 20px 50px -15px rgba(23, 20, 18, 0.14)',
+            card: '0 10px 30px -10px rgba(23, 20, 18, 0.08)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom editorial styling & subtle reveal motion */
+    body {
+      background-color: #FAF7F2;
+      color: #1C1917;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-editorial {
+      font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gold-rule {
+      width: 64px;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(197, 160, 89, 0.25), #C5A059, rgba(197, 160, 89, 0.25));
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D6CEBF;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C5A059;
+    }
+  </style>
+</head>
+<body class="bg-pearl text-ink antialiased selection:bg-champagne/30 selection:text-espresso">
+
+  <!-- Top Utility Strip -->
+  <div class="bg-espresso text-pearl/85 text-xs border-b border-champagne/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 text-champagne font-medium">
+          <span>★ 4.6</span>
+          <span class="text-pearl/70 font-normal">(4,370 Google Reviews) · 3-Star Hotel</span>
+        </span>
+        <span class="hidden md:inline text-pearl/30">|</span>
+        <span class="hidden md:inline text-pearl/80">Mahipalpur, Near Delhi Airport &amp; Aerocity</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span>Check-in: <strong class="text-pearl font-medium">12:00 PM</strong></span>
+        <span class="text-pearl/30">|</span>
+        <span>Check-out: <strong class="text-pearl font-medium">11:00 AM</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header id="siteHeader" class="sticky top-0 z-40 bg-pearl/95 backdrop-blur-md border-b border-stone-200/80 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="h-20 flex items-center justify-between gap-4">
+        <!-- Brand Identity -->
+        <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-full bg-espresso text-champagne border border-champagne/50 flex items-center justify-center font-editorial text-2xl font-semibold tracking-wide shadow-sm group-hover:border-champagne transition-colors">
+            P
+          </div>
+          <div>
+            <div class="flex items-baseline gap-2">
+              <span class="font-editorial text-2xl sm:text-[28px] font-semibold tracking-tight text-espresso leading-none">Hotel Pearl</span>
+              <span class="font-hindi text-sm sm:text-base text-muted font-medium">होटल पर्ल</span>
+            </div>
+            <p class="text-[11px] uppercase tracking-[0.2em] text-muted mt-1">Mahipalpur · New Delhi</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7 text-sm font-medium text-ink/85">
+          <a href="#about" class="hover:text-espresso transition-colors py-2">About</a>
+          <a href="#stays-dining" class="hover:text-espresso transition-colors py-2">Stays &amp; Dining</a>
+          <a href="#amenities" class="hover:text-espresso transition-colors py-2">Amenities</a>
+          <a href="#gallery" class="hover:text-espresso transition-colors py-2">Gallery</a>
+          <a href="#reviews" class="hover:text-espresso transition-colors py-2">Reviews</a>
+          <a href="#location-contact" class="hover:text-espresso transition-colors py-2">Location &amp; Contact</a>
+        </nav>
+
+        <!-- Header Action Buttons -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="https://wa.me/918882417485?text=Hello%20Hotel%20Pearl%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold tracking-wide border border-stone-300 text-espresso hover:border-espresso hover:bg-pearlDark transition-all">
+            <span>WhatsApp</span>
+          </a>
+          <a href="tel:08882417485" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold tracking-wide bg-espresso text-pearl hover:bg-espressoLight border border-espresso transition-all shadow-sm">
+            <span>Call 088824 17485</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl border border-stone-300 text-espresso hover:bg-pearlDark transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileDrawer" class="hidden lg:hidden bg-pearl border-t border-stone-200 px-4 py-5 space-y-2 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-pearlDark">About Us</a>
+      <a href="#stays-dining" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-pearlDark">Rooms &amp; Dining Highlights</a>
+      <a href="#amenities" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-pearlDark">Amenities &amp; Specialities</a>
+      <a href="#gallery" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-pearlDark">Photo Gallery</a>
+      <a href="#reviews" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-pearlDark">Customer Reviews</a>
+      <a href="#location-contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-ink hover:bg-pearlDark">Location &amp; Contact</a>
+      <div class="pt-3 grid grid-cols-2 gap-3 border-t border-stone-200">
+        <a href="tel:08882417485" class="flex items-center justify-center py-3 px-4 rounded-xl bg-espresso text-pearl text-xs font-semibold">Call Now</a>
+        <a href="https://wa.me/918882417485?text=Hello%20Hotel%20Pearl%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center py-3 px-4 rounded-xl border border-espresso text-espresso text-xs font-semibold">WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. PREMIUM HERO SECTION -->
+    <section id="hero" class="relative min-h-[84vh] lg:min-h-[88vh] flex items-center bg-espresso text-pearl overflow-hidden">
+      <!-- Background Photography with Dark Editorial Scrim -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85"
+          alt="Hotel Pearl hospitality atmosphere and warm evening exterior ambiance"
+          onerror="this.src='https://placehold.co/1600x900/171412/C5A059?text=Hotel+Pearl+%7C+Mahipalpur%2C+New+Delhi'"
+          class="w-full h-full object-cover object-center opacity-55 scale-[1.01]"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-espresso via-espresso/85 to-espresso/45"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-espresso via-transparent to-espresso/40"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 w-full">
+        <div class="grid lg:grid-cols-12 gap-10 items-end">
+          <!-- Left Main Hero Copy -->
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2.5 px-4 py-1.5 rounded-full bg-espressoLight/90 border border-champagne/35 text-xs tracking-wider uppercase text-champagneLight">
+              <span>3-Star Hotel</span>
+              <span class="text-pearl/40">•</span>
+              <span>★ 4.6 (4,370 Google Reviews)</span>
+              <span class="text-pearl/40">•</span>
+              <span>Near Delhi Airport &amp; Aerocity</span>
+            </div>
+
+            <div class="space-y-2">
+              <p class="font-hindi text-lg sm:text-xl text-champagneLight/90">होटल पर्ल</p>
+              <h1 class="font-editorial text-5xl sm:text-6xl md:text-7xl font-semibold tracking-tight leading-[1.04] text-pearl">
+                Hotel Pearl
+                <span class="block text-3xl sm:text-4xl md:text-5xl font-normal italic text-champagneLight mt-2">
+                  Comfortable Stays Near Delhi Airport
+                </span>
+              </h1>
+            </div>
+
+            <p class="text-base sm:text-lg text-pearl/85 max-w-2xl leading-relaxed font-light">
+              Located at Block B, N.H-48, Mahipalpur near Aerocity and the Aerocity metro station—offering clean, air-conditioned rooms, friendly hospitality, free Wi-Fi, free parking, and 24-hour room service.
+            </p>
+
+            <!-- Prominent Call Now & WhatsApp CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a href="tel:08882417485" class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-champagne text-espresso font-semibold text-sm sm:text-base hover:bg-champagneLight transition-all shadow-lg">
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                <span>Call Now: 088824 17485</span>
+              </a>
+
+              <a href="https://wa.me/918882417485?text=Hello%20Hotel%20Pearl%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20stay%20details." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-full bg-espressoLight/90 text-pearl border border-champagne/50 font-semibold text-sm sm:text-base hover:bg-espresso hover:border-champagne transition-all">
+                <svg class="w-5 h-5 text-champagne shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.422 5.203 5.328-1.391c1.469.797 3.109 1.219 4.719 1.219 5.516 0 9.969-4.453 9.969-9.969s-4.453-10-9.969-10zm5.828 14.156c-.25.703-1.438 1.344-1.984 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.734-.641-3.047-1.313-5.031-4.375-5.188-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .594.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.281.5-.141.172-.297.391-.422.516-.141.141-.281.297-.125.578.156.281.703 1.156 1.5 1.875 1.031.922 1.906 1.203 2.188 1.344.281.141.438.125.609-.078.172-.188.719-.844.906-1.125.188-.281.391-.234.641-.141.25.094 1.594.75 1.875.891.281.141.469.203.531.313.078.109.078.641-.172 1.344z" />
+                </svg>
+                <span>Enquire on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Quick Stay Card -->
+          <div class="lg:col-span-4">
+            <div class="rounded-3xl bg-espressoLight/90 backdrop-blur-md border border-champagne/30 p-6 sm:p-7 space-y-5 shadow-editorial">
+              <div class="flex items-center justify-between border-b border-pearl/10 pb-4">
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-champagne">Guest Rating</p>
+                  <p class="font-editorial text-3xl font-semibold text-pearl mt-0.5">4.6 / 5.0</p>
+                </div>
+                <div class="text-right">
+                  <p class="text-xs text-pearl/70">Verified Google Listing</p>
+                  <p class="text-sm font-medium text-pearl mt-0.5">4,370 reviews</p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4 text-sm">
+                <div class="rounded-2xl bg-espresso/70 p-3.5 border border-pearl/10">
+                  <p class="text-[11px] uppercase tracking-wider text-pearl/60">Check-in</p>
+                  <p class="text-base font-semibold text-pearl mt-1">12:00 PM</p>
+                </div>
+                <div class="rounded-2xl bg-espresso/70 p-3.5 border border-pearl/10">
+                  <p class="text-[11px] uppercase tracking-wider text-pearl/60">Check-out</p>
+                  <p class="text-base font-semibold text-pearl mt-1">11:00 AM</p>
+                </div>
+              </div>
+
+              <div class="text-xs text-pearl/80 leading-relaxed space-y-1.5 pt-1">
+                <p class="font-medium text-champagneLight">Address:</p>
+                <p>Delhi Airport, A 92, Rd Number 2, near Aerocity, Block B, N.H-48, Mahipalpur, New Delhi, Delhi 110037</p>
+              </div>
+
+              <a href="#location-contact" class="inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-pearl/10 hover:bg-pearl/15 text-pearl text-xs font-semibold tracking-wider uppercase border border-pearl/20 transition-colors">
+                View Map &amp; Directions →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT US SECTION -->
+    <section id="about" class="py-20 lg:py-28 bg-pearl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Editorial Image -->
+          <div class="lg:col-span-6 reveal">
+            <div class="relative rounded-3xl overflow-hidden shadow-editorial border border-stone-200/80 bg-pearlDark">
+              <img
+                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=85"
+                alt="Comfortable guest room interior at Hotel Pearl in Mahipalpur"
+                onerror="this.src='https://placehold.co/1000x800/EFE9DE/171412?text=Hotel+Pearl+%7C+Comfortable+Rooms'"
+                class="w-full h-[380px] sm:h-[460px] object-cover"
+              />
+              <div class="p-5 sm:p-6 bg-pearl border-t border-stone-200/80 flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs uppercase tracking-widest text-muted">Plus Code</p>
+                  <p class="font-semibold text-espresso text-sm mt-0.5">G4XG+5Q New Delhi, Delhi</p>
+                </div>
+                <span class="px-3.5 py-1.5 rounded-full bg-espresso text-champagne text-xs font-medium">3-Star Hotel</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Narrative & Key Highlights -->
+          <div class="lg:col-span-6 space-y-6 reveal">
+            <div class="space-y-3">
+              <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne">About Hotel Pearl · होटल पर्ल</p>
+              <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-espresso leading-tight">
+                Practical Comfort &amp; Warm Hospitality Near Delhi Airport
+              </h2>
+              <div class="gold-rule"></div>
+            </div>
+
+            <p class="text-base text-muted leading-relaxed">
+              Situated in <strong class="text-ink font-medium">Mahipalpur</strong> along N.H-48 near <strong class="text-ink font-medium">Aerocity</strong>, the <strong class="text-ink font-medium">Aerocity metro station</strong>, and <strong class="text-ink font-medium">Delhi Airport</strong>, Hotel Pearl (होटल पर्ल) is a 3-star hotel serving travellers looking for clean, comfortable accommodations and convenient airport access.
+            </p>
+
+            <p class="text-base text-muted leading-relaxed">
+              Across 4,370 Google reviews with a 4.6 rating, guests frequently highlight the hotel’s clean and comfortable rooms, value for money, convenient location near the airport and Aerocity metro station, 24-hour room service with delicious food, and friendly, polite staff.
+            </p>
+
+            <!-- Verified Listing Highlights Grid -->
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-pearlDark/70 border border-stone-200/80">
+                <p class="text-sm font-semibold text-espresso">Prime Airport &amp; Metro Access</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Located in Mahipalpur near Delhi Airport and the Aerocity metro station in a bustling neighbourhood with dining options and proximity to Aravalli Biodiversity Park.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-pearlDark/70 border border-stone-200/80">
+                <p class="text-sm font-semibold text-espresso">Attentive &amp; Polite Service</p>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Recognised by visitors for friendly, kind staff, clean rooms, and round-the-clock room service.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ROOMS, DINING & RATE TRANSPARENCY SECTION -->
+    <section id="stays-dining" class="py-20 lg:py-28 bg-pearlDark/60 border-y border-stone-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl space-y-3 mb-12 reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne">Accommodation &amp; Dining Highlights</p>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-espresso leading-tight">
+            Room &amp; Dining Details From the Listing
+          </h2>
+          <div class="gold-rule"></div>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            In keeping with accuracy and transparency, only room and dining details verified in the provided business listing are shown below—without invented menus or unverified fixed hotel-direct tariffs.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Card 1: Room Option Noted in Listing -->
+          <article class="rounded-3xl bg-pearl border border-stone-200/90 overflow-hidden shadow-card flex flex-col justify-between reveal">
+            <div>
+              <div class="h-52 overflow-hidden bg-stone-200">
+                <img
+                  src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80"
+                  alt="Air-conditioned guest room with double bed at Hotel Pearl"
+                  onerror="this.src='https://placehold.co/800x500/EFE9DE/171412?text=Double+Bed+Room'"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-champagne">Accommodation</span>
+                  <span class="text-xs px-2.5 py-1 rounded-full bg-pearlDark text-espresso font-medium">Air-Conditioned</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-semibold text-espresso">1 Double Bed Room Option</h3>
+                <p class="text-sm text-muted leading-relaxed">
+                  Listing notes a 1 double bed room option along with clean, comfortable rooms and Free Wi-Fi. One visitor review also noted a compact room where they were able to relax.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs text-muted">
+              <span>Check-in 12:00 PM · Check-out 11:00 AM</span>
+              <a href="tel:08882417485" class="font-semibold text-espresso hover:underline">Enquire →</a>
+            </div>
+          </article>
+
+          <!-- Card 2: 24-Hour Room Service & Breakfast -->
+          <article class="rounded-3xl bg-pearl border border-stone-200/90 overflow-hidden shadow-card flex flex-col justify-between reveal">
+            <div>
+              <div class="h-52 overflow-hidden bg-stone-200">
+                <img
+                  src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80"
+                  alt="Dining and breakfast spread representing 24-hour room service and buffet breakfast"
+                  onerror="this.src='https://placehold.co/800x500/EFE9DE/171412?text=24-Hour+Room+Service+%26+Breakfast'"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-champagne">Dining</span>
+                  <span class="text-xs px-2.5 py-1 rounded-full bg-pearlDark text-espresso font-medium">24-Hour Service</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-semibold text-espresso">24-Hour Room Service &amp; Breakfast</h3>
+                <p class="text-sm text-muted leading-relaxed">
+                  Google review highlights mention delicious food available through 24-hour room service. The hotel listing notes <strong class="text-ink font-medium">Paid breakfast</strong>, and visitors have also noted a <strong class="text-ink font-medium">Buffet Breakfast</strong>.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs text-muted">
+              <span>Full à la carte menu not listed</span>
+              <a href="https://wa.me/918882417485?text=Hello%20Hotel%20Pearl%2C%20could%20you%20share%20details%20on%20breakfast%20and%2024-hour%20room%20service%3F" target="_blank" rel="noopener noreferrer" class="font-semibold text-espresso hover:underline">Ask on WhatsApp →</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Booking & Rate Enquiry Information -->
+          <article class="rounded-3xl bg-espresso text-pearl border border-champagne/30 overflow-hidden shadow-card flex flex-col justify-between reveal">
+            <div>
+              <div class="h-52 overflow-hidden bg-espressoLight">
+                <img
+                  src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80"
+                  alt="Warm hospitality lounge and reception atmosphere"
+                  onerror="this.src='https://placehold.co/800x500/241F1C/C5A059?text=Direct+Enquiry+%26+Rates'"
+                  class="w-full h-full object-cover opacity-80"
+                />
+              </div>
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-semibold uppercase tracking-wider text-champagne">Rates &amp; Availability</span>
+                  <span class="text-xs px-2.5 py-1 rounded-full bg-espressoLight text-champagneLight border border-champagne/30">Direct Contact</span>
+                </div>
+                <h3 class="font-editorial text-2xl font-semibold text-pearl">Room Rates &amp; Stay Enquiries</h3>
+                <p class="text-sm text-pearl/80 leading-relaxed">
+                  Listing snapshot notes vary across external booking platforms (such as Agoda, Cleartrip.com, and Booking.com depending on dates and room terms). Contact Hotel Pearl directly to confirm current availability and stay details.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-pearl/10 flex items-center justify-between gap-3">
+              <a href="tel:08882417485" class="flex-1 text-center py-2.5 px-3 rounded-xl bg-champagne text-espresso text-xs font-semibold hover:bg-champagneLight transition-colors">
+                Call 088824 17485
+              </a>
+              <a href="https://wa.me/918882417485?text=Hello%20Hotel%20Pearl%2C%20I%20would%20like%20to%20check%20room%20availability." target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2.5 px-3 rounded-xl border border-pearl/25 text-pearl text-xs font-semibold hover:bg-pearl/10 transition-colors">
+                WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SPECIALITIES & HOTEL AMENITIES SECTION -->
+    <section id="amenities" class="py-20 lg:py-28 bg-pearl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+          <div class="space-y-3 max-w-2xl">
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne">Hotel Details &amp; Specialities</p>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-espresso leading-tight">
+              Amenities &amp; Conveniences Listed for Hotel Pearl
+            </h2>
+            <div class="gold-rule"></div>
+          </div>
+          <p class="text-sm text-muted max-w-sm">
+            Every amenity below comes directly from the Hotel Pearl listing and guest review highlights.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Amenity 1 -->
+          <div class="p-6 rounded-2xl bg-pearlDark/65 border border-stone-200/80 hover:border-champagne/60 transition-colors reveal">
+            <div class="w-11 h-11 rounded-xl bg-espresso text-champagne flex items-center justify-center mb-4 font-editorial text-xl">Wi</div>
+            <h3 class="font-editorial text-2xl font-semibold text-espresso">Free Wi-Fi</h3>
+            <p class="text-sm text-muted mt-2 leading-relaxed">Complimentary wireless connectivity listed as an available hotel amenity for guests.</p>
+          </div>
+
+          <!-- Amenity 2 -->
+          <div class="p-6 rounded-2xl bg-pearlDark/65 border border-stone-200/80 hover:border-champagne/60 transition-colors reveal">
+            <div class="w-11 h-11 rounded-xl bg-espresso text-champagne flex items-center justify-center mb-4 font-editorial text-xl">AC</div>
+            <h3 class="font-editorial text-2xl font-semibold text-espresso">Air-Conditioned</h3>
+            <p class="text-sm text-muted mt-2 leading-relaxed">Air-conditioned comfort suited to New Delhi weather and transit or leisure stays.</p>
+          </div>
+
+          <!-- Amenity 3 -->
+          <div class="p-6 rounded-2xl bg-pearlDark/65 border border-stone-200/80 hover:border-champagne/60 transition-colors reveal">
+            <div class="w-11 h-11 rounded-xl bg-espresso text-champagne flex items-center justify-center mb-4 font-editorial text-xl">P</div>
+            <h3 class="font-editorial text-2xl font-semibold text-espresso">Free Parking</h3>
+            <p class="text-sm text-muted mt-2 leading-relaxed">Listed on-site free parking convenience for guests arriving by private vehicle or cab.</p>
+          </div>
+
+          <!-- Amenity 4 -->
+          <div class="p-6 rounded-2xl bg-pearlDark/65 border border-stone-200/80 hover:border-champagne/60 transition-colors reveal">
+            <div class="w-11 h-11 rounded-xl bg-espresso text-champagne flex items-center justify-center mb-4 font-editorial text-xl">24</div>
+            <h3 class="font-editorial text-2xl font-semibold text-espresso">24-Hour Room Service</h3>
+            <p class="text-sm text-muted mt-2 leading-relaxed">Guests praise delicious food served around the clock via 24-hour room service, alongside paid breakfast.</p>
+          </div>
+
+          <!-- Amenity 5 -->
+          <div class="p-6 rounded-2xl bg-pearlDark/65 border border-stone-200/80 hover:border-champagne/60 transition-colors reveal">
+            <div class="w-11 h-11 rounded-xl bg-espresso text-champagne flex items-center justify-center mb-4 font-editorial text-xl">∞</div>
+            <h3 class="font-editorial text-2xl font-semibold text-espresso">Pool &amp; Accessible</h3>
+            <p class="text-sm text-muted mt-2 leading-relaxed">Listed under hotel details as Accessible and featuring a Pool. Guests may confirm current operational status when calling.</p>
+          </div>
+
+          <!-- Amenity 6 -->
+          <div class="p-6 rounded-2xl bg-pearlDark/65 border border-stone-200/80 hover:border-champagne/60 transition-colors reveal">
+            <div class="w-11 h-11 rounded-xl bg-espresso text-champagne flex items-center justify-center mb-4 font-editorial text-xl">✈</div>
+            <h3 class="font-editorial text-2xl font-semibold text-espresso">Mahipalpur &amp; Aerocity Hub</h3>
+            <p class="text-sm text-muted mt-2 leading-relaxed">Conveniently positioned near Delhi Airport, Aerocity metro station, and Aravalli Biodiversity Park.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PHOTO GALLERY SECTION WITH INTERACTIVE FILTER & LIGHTBOX -->
+    <section id="gallery" class="py-20 lg:py-28 bg-pearlDark/60 border-y border-stone-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+          <div class="space-y-3">
+            <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne">Photo Gallery</p>
+            <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-espresso leading-tight">
+              Visual Impressions of Stay &amp; Hospitality
+            </h2>
+            <div class="gold-rule"></div>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter gallery by category">
+            <button type="button" data-filter="all" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-espresso text-pearl transition-all">All</button>
+            <button type="button" data-filter="rooms" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-pearl text-espresso border border-stone-300 hover:border-espresso transition-all">Rooms</button>
+            <button type="button" data-filter="dining" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-pearl text-espresso border border-stone-300 hover:border-espresso transition-all">Dining &amp; Breakfast</button>
+            <button type="button" data-filter="exterior" class="gallery-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-pearl text-espresso border border-stone-300 hover:border-espresso transition-all">Exterior &amp; Location</button>
+          </div>
+        </div>
+
+        <p class="text-xs text-muted mb-6">
+          Representative hospitality photography illustrating rooms, dining/breakfast ambiance, and airport-area surroundings. Click any photo to view larger.
+        </p>
+
+        <div id="galleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Item 1 -->
+          <button type="button" data-category="rooms" data-src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1400&q=85" data-caption="Comfortable air-conditioned guest room styling" class="gallery-item group relative rounded-2xl overflow-hidden bg-pearl border border-stone-200/80 shadow-card text-left focus:outline-none focus:ring-2 focus:ring-champagne">
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=80" alt="Comfortable air-conditioned guest room styling" onerror="this.src='https://placehold.co/800x600/EFE9DE/171412?text=Guest+Room'" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="p-4 bg-pearl">
+              <span class="text-[11px] uppercase tracking-wider text-champagne font-semibold">Rooms</span>
+              <p class="text-sm font-medium text-espresso mt-0.5">Clean &amp; Comfortable Room Ambience</p>
+            </div>
+          </button>
+
+          <!-- Item 2 -->
+          <button type="button" data-category="dining" data-src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=85" data-caption="Breakfast and 24-hour room service dining inspiration" class="gallery-item group relative rounded-2xl overflow-hidden bg-pearl border border-stone-200/80 shadow-card text-left focus:outline-none focus:ring-2 focus:ring-champagne">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Breakfast and 24-hour room service dining inspiration" onerror="this.src='https://placehold.co/800x600/EFE9DE/171412?text=Dining+%26+Breakfast'" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="p-4 bg-pearl">
+              <span class="text-[11px] uppercase tracking-wider text-champagne font-semibold">Dining &amp; Breakfast</span>
+              <p class="text-sm font-medium text-espresso mt-0.5">Breakfast &amp; 24-Hour Room Service</p>
+            </div>
+          </button>
+
+          <!-- Item 3 -->
+          <button type="button" data-category="exterior" data-src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=85" data-caption="Evening exterior lighting and hotel hospitality feel" class="gallery-item group relative rounded-2xl overflow-hidden bg-pearl border border-stone-200/80 shadow-card text-left focus:outline-none focus:ring-2 focus:ring-champagne">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80" alt="Evening exterior lighting and hotel hospitality feel" onerror="this.src='https://placehold.co/800x600/EFE9DE/171412?text=Exterior+%26+Location'" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="p-4 bg-pearl">
+              <span class="text-[11px] uppercase tracking-wider text-champagne font-semibold">Exterior &amp; Location</span>
+              <p class="text-sm font-medium text-espresso mt-0.5">Mahipalpur &amp; Aerocity Vicinity</p>
+            </div>
+          </button>
+
+          <!-- Item 4 -->
+          <button type="button" data-category="rooms" data-src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=85" data-caption="Relaxing double bed layout for travellers" class="gallery-item group relative rounded-2xl overflow-hidden bg-pearl border border-stone-200/80 shadow-card text-left focus:outline-none focus:ring-2 focus:ring-champagne">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80" alt="Relaxing double bed layout for travellers" onerror="this.src='https://placehold.co/800x600/EFE9DE/171412?text=Double+Bed'" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="p-4 bg-pearl">
+              <span class="text-[11px] uppercase tracking-wider text-champagne font-semibold">Rooms</span>
+              <p class="text-sm font-medium text-espresso mt-0.5">Double Bed Comfort &amp; Rest</p>
+            </div>
+          </button>
+
+          <!-- Item 5 -->
+          <button type="button" data-category="dining" data-src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1400&q=85" data-caption="Morning coffee and breakfast setting" class="gallery-item group relative rounded-2xl overflow-hidden bg-pearl border border-stone-200/80 shadow-card text-left focus:outline-none focus:ring-2 focus:ring-champagne">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Morning coffee and breakfast setting" onerror="this.src='https://placehold.co/800x600/EFE9DE/171412?text=Morning+Breakfast'" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="p-4 bg-pearl">
+              <span class="text-[11px] uppercase tracking-wider text-champagne font-semibold">Dining &amp; Breakfast</span>
+              <p class="text-sm font-medium text-espresso mt-0.5">Morning Refreshments Before Transit</p>
+            </div>
+          </button>
+
+          <!-- Item 6 -->
+          <button type="button" data-category="exterior" data-src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1400&q=85" data-caption="Relaxing hotel pool and leisure atmosphere" class="gallery-item group relative rounded-2xl overflow-hidden bg-pearl border border-stone-200/80 shadow-card text-left focus:outline-none focus:ring-2 focus:ring-champagne">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80" alt="Relaxing hotel pool and leisure atmosphere" onerror="this.src='https://placehold.co/800x600/EFE9DE/171412?text=Pool+%26+Leisure'" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500" />
+            <div class="p-4 bg-pearl">
+              <span class="text-[11px] uppercase tracking-wider text-champagne font-semibold">Exterior &amp; Location</span>
+              <p class="text-sm font-medium text-espresso mt-0.5">Leisure &amp; Pool Amenity Listed</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CUSTOMER REVIEWS SECTION (STRICTLY AUTHENTIC LISTING DATA) -->
+    <section id="reviews" class="py-20 lg:py-28 bg-pearl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl space-y-3 mb-12 reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne">Guest Reviews</p>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-espresso leading-tight">
+            Google Review Summary &amp; Listed Excerpts
+          </h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <!-- Google Rating Summary Banner -->
+        <div class="rounded-3xl bg-espresso text-pearl p-6 sm:p-8 lg:p-10 mb-10 border border-champagne/30 shadow-editorial reveal">
+          <div class="grid lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-4 space-y-2 border-b lg:border-b-0 lg:border-r border-pearl/15 pb-6 lg:pb-0 lg:pr-8">
+              <p class="text-xs uppercase tracking-widest text-champagne">Google Rating</p>
+              <div class="flex items-baseline gap-3">
+                <span class="font-editorial text-6xl font-semibold text-pearl">4.6</span>
+                <span class="text-pearl/70 text-sm">/ 5 across 4,370 reviews</span>
+              </div>
+              <p class="text-champagneLight text-lg tracking-wider">★★★★★</p>
+            </div>
+
+            <div class="lg:col-span-8 space-y-3">
+              <p class="text-xs uppercase tracking-widest text-champagneLight">Google Review Summary</p>
+              <p class="text-base sm:text-lg text-pearl/90 leading-relaxed">
+                “People say this hotel offers clean and comfortable rooms, with delicious food available through 24-hour room service. They also highlight its excellent value and convenient location near the airport and Aerocity metro station. Guests mention the staff are very friendly, polite, and provide outstanding hospitality.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Listed Review Excerpts from Prompt -->
+        <div class="grid md:grid-cols-2 gap-7">
+          <!-- Excerpt 1: Trip.com -->
+          <article class="rounded-3xl bg-pearlDark/65 border border-stone-200/90 p-7 space-y-4 reveal">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-champagne">Trip.com · 3.7/5 (49 reviews)</span>
+              <span class="text-xs text-muted">9 months ago</span>
+            </div>
+            <blockquote class="text-sm sm:text-base text-ink/90 leading-relaxed italic">
+              “The hotel is located a 20-minute drive from the airport. The staff were all very friendly and kind. The room was small, but I was able to relax and …”
+            </blockquote>
+            <p class="text-xs font-medium text-muted pt-2 border-t border-stone-200/80">— Trip.com Member</p>
+          </article>
+
+          <!-- Excerpt 2: Tripadvisor -->
+          <article class="rounded-3xl bg-pearlDark/65 border border-stone-200/90 p-7 space-y-4 reveal">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-semibold uppercase tracking-wider text-champagne">Tripadvisor · 1/5 (1 review)</span>
+              <span class="text-xs text-muted">4 years ago</span>
+            </div>
+            <blockquote class="text-sm sm:text-base text-ink/90 leading-relaxed italic">
+              “Hello, I am frequently visitor of your hotel. I was Front Office Manager of 5 star hotels like JW Marriott, Jaypee, Radisson blue. I know you have 2 …”
+            </blockquote>
+            <p class="text-xs font-medium text-muted pt-2 border-t border-stone-200/80">— Surajgosain</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 & 8. LOCATION, MAP & CONTACT SECTION -->
+    <section id="location-contact" class="py-20 lg:py-28 bg-pearlDark/60 border-t border-stone-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl space-y-3 mb-12 reveal">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne">Location &amp; Direct Contact</p>
+          <h2 class="font-editorial text-4xl sm:text-5xl font-semibold text-espresso leading-tight">
+            Find Hotel Pearl in Mahipalpur, New Delhi
+          </h2>
+          <div class="gold-rule"></div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Left Contact Details & Direct Enquiry -->
+          <div class="lg:col-span-5 rounded-3xl bg-pearl border border-stone-200/90 p-7 sm:p-8 shadow-card flex flex-col justify-between space-y-6 reveal">
+            <div class="space-y-5">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-muted">Address</p>
+                <p class="text-sm sm:text-base text-espresso font-medium mt-1 leading-relaxed">
+                  Delhi Airport, A 92, Rd Number 2, near Aerocity, Block B, N.H-48, Mahipalpur, New Delhi, Delhi 110037
+                </p>
+                <p class="text-xs text-muted mt-1">Plus Code: <span class="font-medium text-ink">G4XG+5Q New Delhi, Delhi</span></p>
+              </div>
+
+              <div class="border-t border-stone-200/80 pt-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-muted">Phone &amp; WhatsApp</p>
+                <a href="tel:08882417485" class="block text-lg font-semibold text-espresso hover:text-champagne transition-colors mt-1">
+                  088824 17485
+                </a>
+                <div class="flex flex-wrap gap-3 mt-3">
+                  <a href="tel:08882417485" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-espresso text-pearl text-xs font-semibold hover:bg-espressoLight transition-colors">
+                    Call Now
+                  </a>
+                  <a href="https://wa.me/918882417485?text=Hello%20Hotel%20Pearl%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-espresso text-espresso text-xs font-semibold hover:bg-pearlDark transition-colors">
+                    Message on WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <div class="border-t border-stone-200/80 pt-4 grid grid-cols-2 gap-4">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-muted">Check-in Time</p>
+                  <p class="text-sm font-semibold text-espresso mt-1">12:00 PM</p>
+                </div>
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-muted">Check-out Time</p>
+                  <p class="text-sm font-semibold text-espresso mt-1">11:00 AM</p>
+                </div>
+              </div>
+
+              <!-- Quick Enquiry Message Helper (Opens WhatsApp with composed message) -->
+              <form id="enquiryForm" class="border-t border-stone-200/80 pt-4 space-y-3">
+                <p class="text-xs font-semibold uppercase tracking-wider text-muted">Quick Stay Enquiry</p>
+                <div class="grid sm:grid-cols-2 gap-3">
+                  <input type="text" id="guestName" placeholder="Your Name" class="w-full px-3.5 py-2.5 rounded-xl bg-pearlDark/60 border border-stone-300 text-sm text-espresso focus:outline-none focus:border-champagne" />
+                  <input type="text" id="guestDates" placeholder="Dates / Guests (optional)" class="w-full px-3.5 py-2.5 rounded-xl bg-pearlDark/60 border border-stone-300 text-sm text-espresso focus:outline-none focus:border-champagne" />
+                </div>
+                <textarea id="guestNote" rows="2" placeholder="Ask about room availability, airport proximity, or amenities..." class="w-full px-3.5 py-2.5 rounded-xl bg-pearlDark/60 border border-stone-300 text-sm text-espresso focus:outline-none focus:border-champagne"></textarea>
+                <button type="submit" class="w-full py-3 px-4 rounded-xl bg-champagne text-espresso text-xs font-semibold uppercase tracking-wider hover:bg-champagneLight transition-colors">
+                  Send Enquiry via WhatsApp
+                </button>
+                <p id="enquiryStatus" class="text-xs text-muted min-h-[1rem]"></p>
+              </form>
+            </div>
+          </div>
+
+          <!-- Right Interactive Google Map & Directions -->
+          <div class="lg:col-span-7 rounded-3xl bg-pearl border border-stone-200/90 overflow-hidden shadow-card flex flex-col reveal">
+            <div class="relative flex-1 min-h-[360px] sm:min-h-[440px] bg-stone-200">
+              <iframe
+                title="Google Map showing Hotel Pearl in Mahipalpur, New Delhi"
+                src="https://www.google.com/maps?q=Hotel+Pearl,+A+92,+Rd+Number+2,+near+Aerocity,+Block+B,+N.H-48,+Mahipalpur,+New+Delhi,+Delhi+110037&output=embed"
+                class="w-full h-full border-0 min-h-[360px] sm:min-h-[440px]"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="p-5 sm:p-6 bg-pearl border-t border-stone-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-espresso">Hotel Pearl (होटल पर्ल) · Mahipalpur, New Delhi 110037</p>
+                <p class="text-xs text-muted mt-0.5">Near Delhi Airport, Aerocity &amp; Aerocity Metro Station</p>
+              </div>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Hotel+Pearl+A+92+Rd+Number+2+near+Aerocity+Block+B+NH-48+Mahipalpur+New+Delhi+110037"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-espresso text-pearl text-xs font-semibold tracking-wider uppercase hover:bg-espressoLight transition-colors shrink-0"
+              >
+                <span>Get Directions</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. COMPREHENSIVE FOOTER -->
+  <footer class="bg-espresso text-pearl border-t border-champagne/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-pearl/10">
+        <!-- Brand & Summary -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-baseline gap-2.5">
+            <span class="font-editorial text-3xl font-semibold text-pearl">Hotel Pearl</span>
+            <span class="font-hindi text-base text-champagneLight">होटल पर्ल</span>
+          </div>
+          <p class="text-sm text-pearl/75 leading-relaxed max-w-md">
+            3-star hotel located at Delhi Airport, A 92, Rd Number 2, near Aerocity, Block B, N.H-48, Mahipalpur, New Delhi, Delhi 110037. Rated 4.6 across 4,370 Google reviews.
+          </p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="lg:col-span-3 space-y-3">
+          <p class="text-xs font-semibold uppercase tracking-widest text-champagne">Navigation</p>
+          <ul class="space-y-2 text-sm text-pearl/80">
+            <li><a href="#about" class="hover:text-champagneLight transition-colors">About Us</a></li>
+            <li><a href="#stays-dining" class="hover:text-champagneLight transition-colors">Stays &amp; Dining</a></li>
+            <li><a href="#amenities" class="hover:text-champagneLight transition-colors">Amenities</a></li>
+            <li><a href="#gallery" class="hover:text-champagneLight transition-colors">Photo Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-champagneLight transition-colors">Customer Reviews</a></li>
+            <li><a href="#location-contact" class="hover:text-champagneLight transition-colors">Location &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Timings -->
+        <div class="lg:col-span-4 space-y-3">
+          <p class="text-xs font-semibold uppercase tracking-widest text-champagne">Contact &amp; Timings</p>
+          <p class="text-sm text-pearl/80 leading-relaxed">
+            A 92, Rd Number 2, near Aerocity, Block B, N.H-48, Mahipalpur, New Delhi 110037
+          </p>
+          <p class="text-sm">
+            <a href="tel:08882417485" class="text-champagneLight font-semibold hover:underline">088824 17485</a>
+          </p>
+          <p class="text-xs text-pearl/70">
+            Check-in: 12:00 PM · Check-out: 11:00 AM
+          </p>
+          <div class="pt-1 flex flex-wrap gap-3 text-xs">
+            <a href="https://wa.me/918882417485" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-espressoLight border border-champagne/30 text-champagneLight hover:border-champagne transition-colors">WhatsApp</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Pearl+Mahipalpur+New+Delhi+110037" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-espressoLight border border-pearl/20 text-pearl/85 hover:text-pearl transition-colors">Google Maps</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-pearl/60">
+        <p>© <span id="currentYear">2026</span> Hotel Pearl (होटल पर्ल). All details presented from verified listing information.</p>
+        <p>Mahipalpur, New Delhi · Plus Code: G4XG+5Q</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Photo Gallery -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-espresso/90 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Enlarged gallery photograph">
+    <div class="max-w-4xl w-full rounded-3xl overflow-hidden bg-espressoLight border border-champagne/35 shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3.5 border-b border-pearl/10">
+        <p id="lightboxCaption" class="text-sm font-medium text-pearl"></p>
+        <button id="closeLightboxBtn" type="button" aria-label="Close image preview" class="w-9 h-9 rounded-full bg-pearl/10 text-pearl hover:bg-pearl/20 flex items-center justify-center transition-colors">
+          ✕
+        </button>
+      </div>
+      <div class="bg-espresso flex items-center justify-center max-h-[75vh] overflow-hidden">
+        <img id="lightboxImg" src="" alt="" class="w-full max-h-[75vh] object-contain" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    (function () {
+      // Dynamic copyright year
+      const yearEl = document.getElementById('currentYear');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Mobile drawer toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileMenuBtn && mobileDrawer) {
+        mobileMenuBtn.addEventListener('click', function () {
+          const isHidden = mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden', !isHidden);
+          mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileDrawer.classList.add('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Header shadow on scroll
+      const header = document.getElementById('siteHeader');
+      window.addEventListener('scroll', function () {
+        if (!header) return;
+        if (window.scrollY > 12) {
+          header.classList.add('shadow-md');
+        } else {
+          header.classList.remove('shadow-md');
+        }
+      }, { passive: true });
+
+      // Subtle scroll-reveal observer
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && revealEls.length > 0) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // Gallery category filter
+      const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(function (b) {
+            b.classList.remove('bg-espresso', 'text-pearl');
+            b.classList.add('bg-pearl', 'text-espresso', 'border', 'border-stone-300');
+          });
+
+          btn.classList.remove('bg-pearl', 'text-espresso', 'border', 'border-stone-300');
+          btn.classList.add('bg-espresso', 'text-pearl');
+
+          galleryItems.forEach(function (item) {
+            const category = item.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // Gallery Lightbox Modal
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+
+      function closeLightbox() {
+        if (!lightboxModal) return;
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      }
+
+      galleryItems.forEach(function (item) {
+        item.addEventListener('click', function () {
+          if (!lightboxModal || !lightboxImg || !lightboxCaption) return;
+          const src = item.getAttribute('data-src');
+          const caption = item.getAttribute('data-caption') || 'Hotel Pearl Gallery';
+          lightboxImg.src = src;
+          lightboxImg.alt = caption;
+          lightboxCaption.textContent = caption;
+          lightboxModal.classList.remove('hidden');
+          lightboxModal.classList.add('flex');
+        });
+      });
+
+      if (closeLightboxBtn) {
+        closeLightboxBtn.addEventListener('click', closeLightbox);
+      }
+
+      if (lightboxModal) {
+        lightboxModal.addEventListener('click', function (e) {
+          if (e.target === lightboxModal) {
+            closeLightbox();
+          }
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeLightbox();
+        }
+      });
+
+      // WhatsApp Enquiry Form Composer
+      const enquiryForm = document.getElementById('enquiryForm');
+      const enquiryStatus = document.getElementById('enquiryStatus');
+
+      if (enquiryForm) {
+        enquiryForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nameVal = (document.getElementById('guestName')?.value || '').trim();
+          const datesVal = (document.getElementById('guestDates')?.value || '').trim();
+          const noteVal = (document.getElementById('guestNote')?.value || '').trim();
+
+          let message = 'Hello Hotel Pearl (होटल पर्ल), I would like to enquire about a stay.';
+          if (nameVal) message += ` Name: ${nameVal}.`;
+          if (datesVal) message += ` Dates/Guests: ${datesVal}.`;
+          if (noteVal) message += ` Details: ${noteVal}`;
+
+          const url = `https://wa.me/918882417485?text=${encodeURIComponent(message)}`;
+          if (enquiryStatus) {
+            enquiryStatus.textContent = 'Opening WhatsApp with your enquiry message...';
+          }
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
